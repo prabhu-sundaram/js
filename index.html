@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <p>Before the script...</p>
+
+  <script>
+    //alert( 'Hello, world!' );
+  </script>
+
+  <p>...After the script.</p>
+  
+
+  <p id="demo">JavaScript can change HTML content.</p>
+
+  <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+  <button type="button" onclick="document.getElementById('demo').innerHTML = 'Hello JavaScript!'">Click Me!</button>
+
+  <button type="button" onclick="document.getElementById('demo2').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+<p id="demo2"></p>
+
+
+
+
+</body>
+</html>

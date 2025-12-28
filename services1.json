@@ -1,0 +1,2524 @@
+{
+  "services": [
+    {
+      "A": "Sr.No.",
+      "B": "Dept name English",
+      "C": "Section Name English",
+      "D": "Category",
+      "E": "Subcategory",
+      "F": "Service code",
+      "G": "Service name English"
+    },
+    {
+      "A": "1",
+      "B": "Accreditation Department",
+      "C": "Departmental Level Service",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Conformity Assessment",
+      "F": "3077",
+      "G": "Request for Accrediting Conformity assessment bodies"
+    },
+    {
+      "A": "2",
+      "B": "Accreditation Department",
+      "C": "Planning & Development Office",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Conformity Assessment",
+      "F": "3079",
+      "G": "Request to participate in proficiency testing program"
+    },
+    {
+      "A": "3",
+      "B": "Accreditation Department",
+      "C": "Planning & Development Office",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Conformity Assessment",
+      "F": "3081",
+      "G": "Request to register in quality assurance standards requirements training course related to accreditation"
+    },
+    {
+      "A": "4",
+      "B": "Accreditation Department",
+      "C": "Departmental Level Service",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Conformity Assessment",
+      "F": "4114",
+      "G": "Request to get a Permission to Practice Activity for conformity body"
+    },
+    {
+      "A": "5",
+      "B": "Accreditation Department",
+      "C": "Departmental Level Service",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Conformity Assessment",
+      "F": "4115",
+      "G": "Request for No Objection Certificate for conformity assessment body licensing"
+    },
+    {
+      "A": "6",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2079",
+      "G": "Request a N.O.C to Demolish a Historical Building in the Historical area"
+    },
+    {
+      "A": "7",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "2080",
+      "G": "Request for the design and execution of an advertising sign board in the historic area"
+    },
+    {
+      "A": "8",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "2081",
+      "G": "Request approval for the Designed advertisement board in the historic area"
+    },
+    {
+      "A": "9",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2082",
+      "G": "Request approval for the execution of an interior design for a building in the historical area"
+    },
+    {
+      "A": "10",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2083",
+      "G": "Request for omitting a historic building from the affection plan"
+    },
+    {
+      "A": "11",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2084",
+      "G": "Request approval for the design of a new building elevation in the historic area"
+    },
+    {
+      "A": "12",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2085",
+      "G": "Request for Permit to maintain historical building owned by Dubai Goverment"
+    },
+    {
+      "A": "13",
+      "B": "Architectural Heritage and Antiquities Department",
+      "C": "Architectural Heritage Projects Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "2086",
+      "G": "Request for Permit to maintain a building in the historical areas"
+    },
+    {
+      "A": "14",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3401",
+      "G": "Request for a building permit renewal"
+    },
+    {
+      "A": "15",
+      "B": "Building Control Department",
+      "C": "Departmental Level Service",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3407",
+      "G": "Request for temporary permit to occupy a location"
+    },
+    {
+      "A": "16",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3418",
+      "G": "Request to changing project's consultant/Contractor after issuance of building permit"
+    },
+    {
+      "A": "17",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3419",
+      "G": "Request to adopt changing project's consultant before issuance of building permit"
+    },
+    {
+      "A": "18",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3422",
+      "G": "Request for building permit cancellation before starting the work"
+    },
+    {
+      "A": "19",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3439",
+      "G": "Request to approve temporary connection of water & electricity services to projects before completion"
+    },
+    {
+      "A": "20",
+      "B": "Building Control Department",
+      "C": "Departmental Level Service",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3443",
+      "G": "Request for \"To Whom it May Concern\" Certificate related to building issues"
+    },
+    {
+      "A": "21",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3444",
+      "G": "Request to get a permit for sand transfer & Supply"
+    },
+    {
+      "A": "22",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3445",
+      "G": "Request to inquire about building violations"
+    },
+    {
+      "A": "23",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3447",
+      "G": "Request for Foundation Inspection"
+    },
+    {
+      "A": "24",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3448",
+      "G": "Request to resolve technical disputes"
+    },
+    {
+      "A": "25",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3449",
+      "G": "Request Completion certificate"
+    },
+    {
+      "A": "26",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3456",
+      "G": "Request for Buildings Technical study"
+    },
+    {
+      "A": "27",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3457",
+      "G": "Request for permit to carry out construction work at night"
+    },
+    {
+      "A": "28",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3460",
+      "G": "Request for extension of time of the grace period to remove a violation related to buildings"
+    },
+    {
+      "A": "29",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3568",
+      "G": "Request to release blocked permits/licenses-Owners"
+    },
+    {
+      "A": "30",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3645",
+      "G": "Request to refund a deposit paid for grace period to remove a violation for buildings/ facilities (existing)"
+    },
+    {
+      "A": "31",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3648",
+      "G": "Request for a technical report to describe existing building/facility"
+    },
+    {
+      "A": "32",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4073",
+      "G": "Request to refund building/ demolition permits deposit"
+    },
+    {
+      "A": "33",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4133",
+      "G": "Request for building completion with dispute"
+    },
+    {
+      "A": "34",
+      "B": "Building Control Department",
+      "C": "Buildings Inspection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4157",
+      "G": "Request for a temporary winter camp"
+    },
+    {
+      "A": "35",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4190",
+      "G": "Request for Structure Inspection"
+    },
+    {
+      "A": "36",
+      "B": "Building Control Department",
+      "C": "Engineering Supervision Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4191",
+      "G": "Request for Services Inspection and Connection"
+    },
+    {
+      "A": "37",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3373",
+      "G": "Request for Local consulting offices regestration- new registration"
+    },
+    {
+      "A": "38",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3375",
+      "G": "Request to activate/renew consultant office license"
+    },
+    {
+      "A": "39",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3376",
+      "G": "Request to modify consultant's registration record data - [Local office]"
+    },
+    {
+      "A": "40",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3377",
+      "G": "Request for temporary license for foreign engineering consultant branch office/associate(new license)"
+    },
+    {
+      "A": "41",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3378",
+      "G": "Request to modify consultant's registration record data [Branch Foreign Companies]"
+    },
+    {
+      "A": "42",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3379",
+      "G": "Request to modify consultant registration status - upgrading"
+    },
+    {
+      "A": "43",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3380",
+      "G": "Request for new registration - contracting companies"
+    },
+    {
+      "A": "44",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3382",
+      "G": "Request to activate/renew contractor license"
+    },
+    {
+      "A": "45",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3383",
+      "G": "Request to modify contractor's registration record data - [Local office]"
+    },
+    {
+      "A": "46",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3384",
+      "G": "Request for temporary license for foreign contracting company branch office/associate (new license)"
+    },
+    {
+      "A": "47",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3385",
+      "G": "Request to modify contractor's registration record data [Foreign engineering companies]"
+    },
+    {
+      "A": "48",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3386",
+      "G": "Request to modify contractor registration status - upgrading"
+    },
+    {
+      "A": "49",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3387",
+      "G": "Request to be registered in the engineering consultation practitioners register"
+    },
+    {
+      "A": "50",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3388",
+      "G": "Request to be registered in the contracting practitioners register"
+    },
+    {
+      "A": "51",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3389",
+      "G": "Request to approve assigning specialized project to a branch of foreign consultant office"
+    },
+    {
+      "A": "52",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3390",
+      "G": "Request to approve carrying out a project of a higher level"
+    },
+    {
+      "A": "53",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3391",
+      "G": "Request for accreditation of  technical staff"
+    },
+    {
+      "A": "54",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3392",
+      "G": "Request to Release of a blocked consultants-exception request"
+    },
+    {
+      "A": "55",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3395",
+      "G": "Request to permit carrying out site preparation &/or hoarding &/or excavating &/or shoring & or pilling work (Preliminary)"
+    },
+    {
+      "A": "56",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3396",
+      "G": "Request to permit carrying out site preparation &/or hoarding &/or excavating &/or shoring & or pilling work (Final)"
+    },
+    {
+      "A": "57",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3397",
+      "G": "Request for New Building permit (Preliminary)"
+    },
+    {
+      "A": "58",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3398",
+      "G": "Request for New Building permit (Final)"
+    },
+    {
+      "A": "59",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3399",
+      "G": "Request to Permit modifications/additions for buildings -  (Preliminary("
+    },
+    {
+      "A": "60",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3400",
+      "G": "Request to Permit modifications/additions for buildings -(Final)"
+    },
+    {
+      "A": "61",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3402",
+      "G": "Request to extend the period for approved engineering drawings"
+    },
+    {
+      "A": "62",
+      "B": "Building Permits Department",
+      "C": "Research and Building Systems Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3403",
+      "G": "Request to approve a new building System"
+    },
+    {
+      "A": "63",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3408",
+      "G": "Request for Permit to carryout pavements interlook"
+    },
+    {
+      "A": "64",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3411",
+      "G": "Request for Painting permit"
+    },
+    {
+      "A": "65",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3413",
+      "G": "Request for Maintenance permit"
+    },
+    {
+      "A": "66",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3417",
+      "G": "Request to issue building Demolishing license"
+    },
+    {
+      "A": "67",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3423",
+      "G": "Request for Building permit application cancellation"
+    },
+    {
+      "A": "68",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3424",
+      "G": "Request for the gate level of the entrance to the building"
+    },
+    {
+      "A": "69",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3428",
+      "G": "Request to permit landscaping work within road corridor"
+    },
+    {
+      "A": "70",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3429",
+      "G": "Request for reserving and use external pavement (Construction period)"
+    },
+    {
+      "A": "71",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3430",
+      "G": "Request for No Objection Letter to increase electric current"
+    },
+    {
+      "A": "72",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3431",
+      "G": "Request for DM No Objection Letter to add new electricity/water meter"
+    },
+    {
+      "A": "73",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3437",
+      "G": "Request for exception"
+    },
+    {
+      "A": "74",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3440",
+      "G": "Request for copy of approved engineering drawings"
+    },
+    {
+      "A": "75",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3530",
+      "G": "Request for structural license for (roof/pole)advertisement"
+    },
+    {
+      "A": "76",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3642",
+      "G": "Request to Release of a blocked contractors-exception request"
+    },
+    {
+      "A": "77",
+      "B": "Building Permits Department",
+      "C": "Departmental Level Services",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "3992",
+      "G": "Request for training on online building services"
+    },
+    {
+      "A": "78",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "4018",
+      "G": "Request for a Permit for setting up temporary tents"
+    },
+    {
+      "A": "79",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4122",
+      "G": "Request to approve a project if blocked for new projects- Quota study"
+    },
+    {
+      "A": "80",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4127",
+      "G": "Request to Permit simple modifications/ additions to an existing building(s)"
+    },
+    {
+      "A": "81",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4151",
+      "G": "Request to modify building materials suppliers and manufacturers registration record data"
+    },
+    {
+      "A": "82",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4152",
+      "G": "Request to be registered in the Building materials suppliers and manufacturers practitioners register"
+    },
+    {
+      "A": "83",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4153",
+      "G": "Request to release blocked suppliers and manufacturer of building materials-exception request"
+    },
+    {
+      "A": "84",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4154",
+      "G": "Request of Building materials suppliers and manufacturers registration"
+    },
+    {
+      "A": "85",
+      "B": "Building Permits Department",
+      "C": "Consultants & Contractors Qualification Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Consultants, Contractors and Building Materials Suppliers Services",
+      "F": "4155",
+      "G": "Request to activate/renew building materials suppliers and manufacturers registration"
+    },
+    {
+      "A": "86",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4183",
+      "G": "Request for Boundary wall / fence"
+    },
+    {
+      "A": "87",
+      "B": "Building Permits Department",
+      "C": "Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4193",
+      "G": "Request for self decor Permit"
+    },
+    {
+      "A": "88",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Children City Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3059",
+      "G": "Request to visit the Children City"
+    },
+    {
+      "A": "89",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Children City Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3060",
+      "G": "Request to rent Children City facilities"
+    },
+    {
+      "A": "90",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Children City Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3061",
+      "G": "Request to Issue/ Renew Children City membership card"
+    },
+    {
+      "A": "91",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Parks and Recreation Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3941",
+      "G": "Request for Dubai Public Parks Membership Card"
+    },
+    {
+      "A": "92",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Parks and Recreation Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3942",
+      "G": "Request for Mishref park swimming pools membership card"
+    },
+    {
+      "A": "93",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Parks and Recreation Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3944",
+      "G": "Request submitted to rent Al-Mamzar Park Chalet"
+    },
+    {
+      "A": "94",
+      "B": "Department of Public Parks and Recreational Facilities",
+      "C": "Parks and Recreation Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "4020",
+      "G": "Filming / Promotion Request at Public Parks"
+    },
+    {
+      "A": "95",
+      "B": "Department of Sewerage Treatment Plants and Drainage Network",
+      "C": "Technical and Administrative Support Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3053",
+      "G": "Request for Sewage withdrawal"
+    },
+    {
+      "A": "96",
+      "B": "Department of Sewerage Treatment Plants and Drainage Network",
+      "C": "Technical and Administrative Support Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3728",
+      "G": "Request for registration of septic tanks"
+    },
+    {
+      "A": "97",
+      "B": "Department of Sewerage Treatment Plants and Drainage Network",
+      "C": "Technical and Administrative Support Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3730",
+      "G": "Request to buy organic fertilizers"
+    },
+    {
+      "A": "98",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3039",
+      "G": "Request to adjust Manholes & FIC levels"
+    },
+    {
+      "A": "99",
+      "B": "Drainage Projects Department",
+      "C": "Drainage & Irrigation Systems Planning &Design Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3040",
+      "G": "Request for No Objection Certificate for drainage & irrigation networks"
+    },
+    {
+      "A": "100",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3049",
+      "G": "Request for a permit for land draining and dewatering"
+    },
+    {
+      "A": "101",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3050",
+      "G": "Request for a permanent connection to sewerage network or additional connection"
+    },
+    {
+      "A": "102",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3202",
+      "G": "Request to change (FIC) location or rain water drainage connection point /lines position"
+    },
+    {
+      "A": "103",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3204",
+      "G": "Request to re-allocate sewer line(s) location"
+    },
+    {
+      "A": "104",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3495",
+      "G": "Request for NOC to Discharge Groundwater into Temporary Lagoons"
+    },
+    {
+      "A": "105",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3796",
+      "G": "Request for a temporary connection to a sewerage network"
+    },
+    {
+      "A": "106",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "4131",
+      "G": "Request for Disconnection of Drainage Services"
+    },
+    {
+      "A": "107",
+      "B": "Drainage Projects Department",
+      "C": "Drainage Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "4134",
+      "G": "Request for connection to storm water network"
+    },
+    {
+      "A": "108",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Product Conformity Assessment Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "ProductConformity",
+      "F": "2985",
+      "G": "Request  for Factory Assessment Certification/ Conformerty mark and Technical Approval"
+    },
+    {
+      "A": "109",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Consumer Products and Commodities Laboratory Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3032",
+      "G": "Request for testing Consumers products"
+    },
+    {
+      "A": "110",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Product Conformity Assessment Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "ProductConformity",
+      "F": "3043",
+      "G": "Request for block batch and Type 1 certification"
+    },
+    {
+      "A": "111",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Metrology Laboratories Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3044",
+      "G": "Request for calibration of instruments and equipment"
+    },
+    {
+      "A": "112",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Food & Environment Laboratories Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3046",
+      "G": "Request for testing food items"
+    },
+    {
+      "A": "113",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Consumer Products and Commodities Laboratory Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3051",
+      "G": "Request for Testing and Hallmarking of precious metals and gemstones"
+    },
+    {
+      "A": "114",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Construction Materials Laboratory Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3070",
+      "G": "Request Testing Of Construction Materials Samples"
+    },
+    {
+      "A": "115",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Food & Environment Laboratories Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3076",
+      "G": "Request for testing environmental samples"
+    },
+    {
+      "A": "116",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Product Conformity Assessment Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "ProductConformity",
+      "F": "3270",
+      "G": "Request for standards and publications prepared by Dubai Municipality"
+    },
+    {
+      "A": "117",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Renewable and Electromechanical Energy Laboratory Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3505",
+      "G": "Request for Testing Electromechanical Appliances"
+    },
+    {
+      "A": "118",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Product Conformity Assessment Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "ProductConformity",
+      "F": "4177",
+      "G": "Request for Registration of Suppliers of Certified Products"
+    },
+    {
+      "A": "119",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Construction Materials Laboratory Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "4179",
+      "G": "Project Registration-For Testing Construction Materials"
+    },
+    {
+      "A": "120",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Departmental Level Services",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "4180",
+      "G": "Request for training in dubai Central Laboratory"
+    },
+    {
+      "A": "121",
+      "B": "Dubai Central Laboratory Department",
+      "C": "Product Conformity Assessment Section",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "ProductConformity",
+      "F": "4192",
+      "G": "Request for Verification and Attestation of Conformity"
+    },
+    {
+      "A": "122",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3279",
+      "G": "Request for NOC for Construction of Coastal Structures within The Coastal Zone & Inland Waterways"
+    },
+    {
+      "A": "123",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3280",
+      "G": "Request for Marine Data"
+    },
+    {
+      "A": "124",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3464",
+      "G": "Request for NOC for Sand Excavation within the Coastal Zone"
+    },
+    {
+      "A": "125",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3465",
+      "G": "Request for NOC for Dredging within the Coastal Zone"
+    },
+    {
+      "A": "126",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3466",
+      "G": "Request for NOC to Discharge Groundwater to the Sea or Inland Waterways"
+    },
+    {
+      "A": "127",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3468",
+      "G": "Request for NOC for Activities on the Beaches & Inland Waterways"
+    },
+    {
+      "A": "128",
+      "B": "Environment Department",
+      "C": "Environmental Planning & Studies Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3485",
+      "G": "Request for Environmental Clearance for Industrial Projects"
+    },
+    {
+      "A": "129",
+      "B": "Environment Department",
+      "C": "Environmental Planning & Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3486",
+      "G": "Request for environmental Permit for developing & infrastructure projects"
+    },
+    {
+      "A": "130",
+      "B": "Environment Department",
+      "C": "Environmental Planning & Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3487",
+      "G": "Request for No Objection Certificate for Telecommunication Towers"
+    },
+    {
+      "A": "131",
+      "B": "Environment Department",
+      "C": "Environmental Planning & Studies Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3494",
+      "G": "Request for Permit to Store Dangerous goods"
+    },
+    {
+      "A": "132",
+      "B": "Environment Department",
+      "C": "Natural Resources Protection Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3496",
+      "G": "Request for No Objection Certificate for Well Drilling"
+    },
+    {
+      "A": "133",
+      "B": "Environment Department",
+      "C": "Environmental Control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3498",
+      "G": "Request for Permit to get agricultural Soil"
+    },
+    {
+      "A": "134",
+      "B": "Environment Department",
+      "C": "Natural Resources Protection Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3500",
+      "G": "Request for Recreational Fishing License string and hooks)"
+    },
+    {
+      "A": "135",
+      "B": "Environment Department",
+      "C": "Natural Resources Protection Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3503",
+      "G": "Request for Permit to Visit Wildlife Sanctuary"
+    },
+    {
+      "A": "136",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3504",
+      "G": "Request for No Objection Certificate for draw water from marine environment"
+    },
+    {
+      "A": "137",
+      "B": "Environment Department",
+      "C": "Coastal Environment Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3701",
+      "G": "Request for NOC for Construction of Minor Structures within The Coastal Zone & Inland Waterways"
+    },
+    {
+      "A": "138",
+      "B": "Environment Department",
+      "C": "Natural Resources Protection Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "3880",
+      "G": "Request for artisanal Fishing License"
+    },
+    {
+      "A": "139",
+      "B": "Executive Planning Department",
+      "C": "Planning Permit Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3583",
+      "G": "Request for planning permits"
+    },
+    {
+      "A": "140",
+      "B": "Executive Planning Department",
+      "C": "Planning Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3586",
+      "G": "Request for purchasing/combining areas adjacent to the plot"
+    },
+    {
+      "A": "141",
+      "B": "Executive Planning Department",
+      "C": "Planning Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3587",
+      "G": "Inquire about Industrial Land or Similar Activities"
+    },
+    {
+      "A": "142",
+      "B": "Executive Planning Department",
+      "C": "Planning Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3589",
+      "G": "Request for Initial temporary land usage approval"
+    },
+    {
+      "A": "143",
+      "B": "Executive Planning Department",
+      "C": "Planning Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3590",
+      "G": "Request for land allocation-public services/facilities"
+    },
+    {
+      "A": "144",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3821",
+      "G": "Request for an advertisement permit for banners"
+    },
+    {
+      "A": "145",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3848",
+      "G": "Request for an Approval for Advertisement Mopis/light poles"
+    },
+    {
+      "A": "146",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3849",
+      "G": "Request for an Approval  for Advertisement on Hoarding/ Unipole/ Minipole/ On the top of buildings/Megacom/Electronic/Paylon"
+    },
+    {
+      "A": "147",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3850",
+      "G": "Request for an Advertisement permit for air balloons or air filled models"
+    },
+    {
+      "A": "148",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3851",
+      "G": "Request for an Advertisement permit on Airplanes medium"
+    },
+    {
+      "A": "149",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3852",
+      "G": "Request for an Advertisement permit on building facade/ buildings and towers names"
+    },
+    {
+      "A": "150",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3853",
+      "G": "Request for an Advertisement permit in booklets and maps"
+    },
+    {
+      "A": "151",
+      "B": "Executive Planning Department",
+      "C": "Advertisement Section",
+      "D": "Business",
+      "E": "Advertisement Permits",
+      "F": "3854",
+      "G": "Request for an Advertisement permit for advertising content"
+    },
+    {
+      "A": "152",
+      "B": "Executive Planning Department",
+      "C": "Planning Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4136",
+      "G": "Request for renewal of desert tourism camps contracts"
+    },
+    {
+      "A": "153",
+      "B": "Finance Department",
+      "C": "Accounts Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "2207",
+      "G": "Request to refund deposited insurance"
+    },
+    {
+      "A": "154",
+      "B": "Finance Department",
+      "C": "Treasury Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "2309",
+      "G": "Request for issuing receipts"
+    },
+    {
+      "A": "155",
+      "B": "Finance Department",
+      "C": "Compensation Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3864",
+      "G": "Request for Monetary Compensation on Properties/ Lands that are effected by the Urban Planning Projects"
+    },
+    {
+      "A": "156",
+      "B": "Finance Department",
+      "C": "Treasury Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "4068",
+      "G": "Request to get Payment Receipt (Loss of payment receipt cases)"
+    },
+    {
+      "A": "157",
+      "B": "Finance Department",
+      "C": "Compensation Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "4159",
+      "G": "Request for Evaluation third parties projects"
+    },
+    {
+      "A": "158",
+      "B": "Food Safety Department",
+      "C": "Studies and Nutrition System Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2974",
+      "G": "Request for Food Item Registration and Label Assessment"
+    },
+    {
+      "A": "159",
+      "B": "Food Safety Department",
+      "C": "Permits and Applied Nutrition Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2975",
+      "G": "Request for Permit Related to Food Stuff Establishment"
+    },
+    {
+      "A": "160",
+      "B": "Food Safety Department",
+      "C": "Permits and Applied Nutrition Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "2976",
+      "G": "Request for Food Stuff Establishment Trade License NOC"
+    },
+    {
+      "A": "161",
+      "B": "Food Safety Department",
+      "C": "Permits and Applied Nutrition Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "2978",
+      "G": "Approval of Training/Consultancy Companies"
+    },
+    {
+      "A": "162",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2980",
+      "G": "Request for Food Consignment Release permit."
+    },
+    {
+      "A": "163",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2981",
+      "G": "Request to transfer food consignment from Dubai ports to other Emirates and vise versa"
+    },
+    {
+      "A": "164",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2982",
+      "G": "Request to approve Releasing of Food consignment for Re-export Purpose"
+    },
+    {
+      "A": "165",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2983",
+      "G": "Request for Food Export/ Food Health certificate"
+    },
+    {
+      "A": "166",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "2984",
+      "G": "Request to approve food Items Destruction"
+    },
+    {
+      "A": "167",
+      "B": "Food Safety Department",
+      "C": "Food Trade Control Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "4004",
+      "G": "Pay import/Export violation fines"
+    },
+    {
+      "A": "168",
+      "B": "General Maintenance Department",
+      "C": "Technical Services Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4117",
+      "G": "Request for a design of service blocks drawings for national houses/farms"
+    },
+    {
+      "A": "169",
+      "B": "General Maintenance Department",
+      "C": "Governmental  Buildings and Facilities Maintenance Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4118",
+      "G": "Request for Evaluation of Maintenance Works"
+    },
+    {
+      "A": "170",
+      "B": "General Projects Department",
+      "C": "Departmental Level Services",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3041",
+      "G": "Project Management Request"
+    },
+    {
+      "A": "171",
+      "B": "General Revenues Department",
+      "C": "Services and Claims Revenues Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "2206",
+      "G": "Request for DM Fines/ Fees Return"
+    },
+    {
+      "A": "172",
+      "B": "General Revenues Department",
+      "C": "Services and Claims Revenues Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "2235",
+      "G": "Request for DM Fines/ Violations Inquiry"
+    },
+    {
+      "A": "173",
+      "B": "General Revenues Department",
+      "C": "Housing and Marlets Revenues Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "4113",
+      "G": "Request to update residential data"
+    },
+    {
+      "A": "174",
+      "B": "General Revenues Department",
+      "C": "Hotel Establishments Revenues Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "4121",
+      "G": "Request for No Objection to activate the tourism license"
+    },
+    {
+      "A": "175",
+      "B": "General Revenues Department",
+      "C": "Hotel Establishments Revenues Section",
+      "D": "Business",
+      "E": "Hotels, Commercial and Residential Fees",
+      "F": "4137",
+      "G": "Request of  DM Fees payment for Hotels and leisure Establishments"
+    },
+    {
+      "A": "176",
+      "B": "General Revenues Department",
+      "C": "Housing and Marlets Revenues Section",
+      "D": "Business",
+      "E": "Hotels, Commercial and Residential Fees",
+      "F": "4146",
+      "G": "Request to update municipality fees on trade licenses"
+    },
+    {
+      "A": "177",
+      "B": "General Revenues Department",
+      "C": "Services and Claims Revenues Section",
+      "D": "Business",
+      "E": "Financial Services",
+      "F": "4178",
+      "G": "Request for Fines Installment"
+    },
+    {
+      "A": "178",
+      "B": "General Revenues Department",
+      "C": "Housing and Marlets Revenues Section",
+      "D": "Business",
+      "E": "Hotels, Commercial and Residential Fees",
+      "F": "4185",
+      "G": "Request  for Markets Fees Calculation for Private Properties and Investment Plots"
+    },
+    {
+      "A": "179",
+      "B": "General Revenues Department",
+      "C": "Housing and Marlets Revenues Section",
+      "D": "Business",
+      "E": "Hotels, Commercial and Residential Fees",
+      "F": "4186",
+      "G": "Request for Markets fees calculation for hotel establishments"
+    },
+    {
+      "A": "180",
+      "B": "Geographical Information System Center",
+      "C": "Geoinformation Network Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Geospatial Information",
+      "F": "2163",
+      "G": "Request for Geospatial Data Access"
+    },
+    {
+      "A": "181",
+      "B": "Geographical Information System Center",
+      "C": "GIS Data Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Geospatial Information",
+      "F": "2165",
+      "G": "Request Geographic map and Data"
+    },
+    {
+      "A": "182",
+      "B": "Geographical Information System Center",
+      "C": "Geoinformation Network Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Geospatial Information",
+      "F": "3712",
+      "G": "Request Amakin Viewer Privilege"
+    },
+    {
+      "A": "183",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Irrigation Systems Operation & Maintenance Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3054",
+      "G": "Request to execute limit irrigation network"
+    },
+    {
+      "A": "184",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Irrigation Projects Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3055",
+      "G": "Request for connection with irrigation network system to get treated wastewater"
+    },
+    {
+      "A": "185",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Irrigation Projects Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Drainage and Irrigation Networks Services",
+      "F": "3088",
+      "G": "Request to approve project designs irrigation systems"
+    },
+    {
+      "A": "186",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Horticulture Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3909",
+      "G": "Request for NOC to work on the cultivated areas"
+    },
+    {
+      "A": "187",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Horticulture Services Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3945",
+      "G": "Request for Tree pruning for household"
+    },
+    {
+      "A": "188",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Horticulture Services Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3947",
+      "G": "Request for NOC to obtain trade license to practice horticulture activity in Dubai"
+    },
+    {
+      "A": "189",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Horticulture Services Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "3949",
+      "G": "Request to buy horticulture plants"
+    },
+    {
+      "A": "190",
+      "B": "Horticulture and Irrigation Department",
+      "C": "Horticulture Services Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Agriculture Services",
+      "F": "4025",
+      "G": "Request for agricultural pests control"
+    },
+    {
+      "A": "191",
+      "B": "Human Resources Department",
+      "C": "Dubai Municipality Club Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "4059",
+      "G": "Request of issuance/ renewal Dubai Municipality Club Membership Card"
+    },
+    {
+      "A": "192",
+      "B": "Human Resources Department",
+      "C": "Dubai Municipality Club Section",
+      "D": "Recreation",
+      "E": "Recreational Services",
+      "F": "4064",
+      "G": "Request to reserve DM Club Facilities/ Services"
+    },
+    {
+      "A": "193",
+      "B": "Investment Department",
+      "C": "Market Management Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "2997",
+      "G": "Request to enter drivers lounge/ Fruits and Vegetable Market"
+    },
+    {
+      "A": "194",
+      "B": "Investment Department",
+      "C": "Market Management Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "2998",
+      "G": "Request to enter/ensure parking for refrigerated trucks in the dump yard of fruit and vegetable market"
+    },
+    {
+      "A": "195",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3000",
+      "G": "Request to transfer or exchange leased properties in DM Markets"
+    },
+    {
+      "A": "196",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3002",
+      "G": "Request to present an investment projects related to the services/municipal facilities"
+    },
+    {
+      "A": "197",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3066",
+      "G": "Request to lease available municipal properties"
+    },
+    {
+      "A": "198",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3067",
+      "G": "Request for Tenancy Contract Renewal"
+    },
+    {
+      "A": "199",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3068",
+      "G": "Request for Tenancy Contract Termination"
+    },
+    {
+      "A": "200",
+      "B": "Investment Department",
+      "C": "Investment Development Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "3069",
+      "G": "Request to transfer the lease to the heirs"
+    },
+    {
+      "A": "201",
+      "B": "Investment Department",
+      "C": "Market Management Section",
+      "D": "Business",
+      "E": "Municipality Markets Services",
+      "F": "4156",
+      "G": "Request approval for modifications/additions in leased properties in DM Markets"
+    },
+    {
+      "A": "202",
+      "B": "Municipality Centers Department",
+      "C": "Departmental Level Services",
+      "D": "Product Conformity, Lab Test and Calibration",
+      "E": "Lab Tests and Calibration",
+      "F": "3222",
+      "G": "Request to purchase books"
+    },
+    {
+      "A": "203",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "2979",
+      "G": "Request to Food Contact Materials Registeration"
+    },
+    {
+      "A": "204",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3542",
+      "G": "Request for Common Kitchen in Labor Accommodation"
+    },
+    {
+      "A": "205",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3550",
+      "G": "Request for approval of public and private Swimming Pool Drawings"
+    },
+    {
+      "A": "206",
+      "B": "Public Health & Safety Department",
+      "C": "Environmental Health Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3551",
+      "G": "Request for building health & safety self- compliance report"
+    },
+    {
+      "A": "207",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "3552",
+      "G": "Request for Permit for Toys Importation"
+    },
+    {
+      "A": "208",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3553",
+      "G": "Request for Smoking Area Permit"
+    },
+    {
+      "A": "209",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3554",
+      "G": "Request for permit for activity or play area"
+    },
+    {
+      "A": "210",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "3555",
+      "G": "Request for Consumer Product Import / Re Export"
+    },
+    {
+      "A": "211",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "3560",
+      "G": "Request for Consumer Product Registration (MONTAJI)"
+    },
+    {
+      "A": "212",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "3835",
+      "G": "Request for Free Sale Certification"
+    },
+    {
+      "A": "213",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "3836",
+      "G": "Request for No Objection Permit to approve Consumer Products Advertisements"
+    },
+    {
+      "A": "214",
+      "B": "Public Health & Safety Department",
+      "C": "Systems & Studies Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3841",
+      "G": "Request for Accident Investigation Report"
+    },
+    {
+      "A": "215",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "3844",
+      "G": "Request for Guard Residence Permit"
+    },
+    {
+      "A": "216",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3950",
+      "G": "Request for No Objection Certificate  for health & safety activity"
+    },
+    {
+      "A": "217",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Business",
+      "E": "Consumer Products",
+      "F": "4158",
+      "G": "Request to approve Modification in Consumer Products Label"
+    },
+    {
+      "A": "218",
+      "B": "Public Health & Safety Department",
+      "C": "Registration & Permits Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "4187",
+      "G": "Request  for Annual approval of Health Consultancy & Training companies"
+    },
+    {
+      "A": "219",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3170",
+      "G": "Request for health requirements compliance report to establish veterinary Activity (temporary / permanent)"
+    },
+    {
+      "A": "220",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "3173",
+      "G": "Request to receive confiscated stray animals"
+    },
+    {
+      "A": "221",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Veterinary Services",
+      "F": "3174",
+      "G": "Request for veterinary item registration"
+    },
+    {
+      "A": "222",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "3177",
+      "G": "Request for animal treatment"
+    },
+    {
+      "A": "223",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "3179",
+      "G": "Request for animal registration /numbering"
+    },
+    {
+      "A": "224",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "3182",
+      "G": "Request for Veterinary Health Certificate"
+    },
+    {
+      "A": "225",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Pest Control Services",
+      "F": "3184",
+      "G": "Request for pesticide efficancy test"
+    },
+    {
+      "A": "226",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3187",
+      "G": "Request for approval of pest control supervisor/operator"
+    },
+    {
+      "A": "227",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3188",
+      "G": "Request for public health pest control training courses enrollment"
+    },
+    {
+      "A": "228",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Pest Control Services",
+      "F": "3193",
+      "G": "Request for identification of pest specimens"
+    },
+    {
+      "A": "229",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Pest Control Services",
+      "F": "3196",
+      "G": "Request for public health Pest Control"
+    },
+    {
+      "A": "230",
+      "B": "Public Health Services Department",
+      "C": "Abattoirs Section",
+      "D": "Business",
+      "E": "Food Services",
+      "F": "3198",
+      "G": "Request for slaughterhouse(Abattoir) services"
+    },
+    {
+      "A": "231",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "3828",
+      "G": "Request for veterinary parasites control"
+    },
+    {
+      "A": "232",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Pest Control Services",
+      "F": "3912",
+      "G": "Request for ship sanitation certificate"
+    },
+    {
+      "A": "233",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3913",
+      "G": "Request for NOC for public health pest control activity"
+    },
+    {
+      "A": "234",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Pest Control Services",
+      "F": "3914",
+      "G": "Request for Materials and Products fumigation permit"
+    },
+    {
+      "A": "235",
+      "B": "Public Health Services Department",
+      "C": "Public Health pest control Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3915",
+      "G": "Request for pest control supervisor/operator identity card"
+    },
+    {
+      "A": "236",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Veterinary Services",
+      "F": "3919",
+      "G": "Request for permit to release imported veterinary shipments"
+    },
+    {
+      "A": "237",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Veterinary Services",
+      "F": "3920",
+      "G": "Request permit to admit animals/veterinary products into the Markets"
+    },
+    {
+      "A": "238",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "4130",
+      "G": "Request for adopting a pet"
+    },
+    {
+      "A": "239",
+      "B": "Public Health Services Department",
+      "C": "Veterinary Services Section",
+      "D": "Business",
+      "E": "Animal Care",
+      "F": "4141",
+      "G": "Request for Veterinary Health Card"
+    },
+    {
+      "A": "240",
+      "B": "Public Health Services Department",
+      "C": "Clinic and Medical Services Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Health and Public Safety",
+      "F": "4167",
+      "G": "Request related to deceased people"
+    },
+    {
+      "A": "241",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3682",
+      "G": "Request to review gate level calculations"
+    },
+    {
+      "A": "242",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3683",
+      "G": "Request for checking service line route/ level"
+    },
+    {
+      "A": "243",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3687",
+      "G": "Request for Marine Demarcation"
+    },
+    {
+      "A": "244",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3688",
+      "G": "Request for Electronic Navigation Charts ENC."
+    },
+    {
+      "A": "245",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3692",
+      "G": "Request for orthometric height conversion"
+    },
+    {
+      "A": "246",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3693",
+      "G": "Request For Coordinates Transformation"
+    },
+    {
+      "A": "247",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3694",
+      "G": "Request for the raw GPS data"
+    },
+    {
+      "A": "248",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3695",
+      "G": "Request for surveyors assessment certificate"
+    },
+    {
+      "A": "249",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3696",
+      "G": "Request for Final Survey Certificate"
+    },
+    {
+      "A": "250",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3697",
+      "G": "Request for Survey Report"
+    },
+    {
+      "A": "251",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3698",
+      "G": "Request for Construction Demarcation"
+    },
+    {
+      "A": "252",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3699",
+      "G": "Request for New Control Points Establishment"
+    },
+    {
+      "A": "253",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3700",
+      "G": "Request for Initial NOC to start Project"
+    },
+    {
+      "A": "254",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3702",
+      "G": "Request for Digital Terrain Model Data"
+    },
+    {
+      "A": "255",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3704",
+      "G": "Request for Defect Liability Certificate after the maintenance period"
+    },
+    {
+      "A": "256",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3705",
+      "G": "Request for Dubai Virtual Reference System (DVRS) Real time subscription"
+    },
+    {
+      "A": "257",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3706",
+      "G": "Request For Control Coordinates (Hz & V)"
+    },
+    {
+      "A": "258",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3707",
+      "G": "Request for Re-Check and re-setting land demarcation"
+    },
+    {
+      "A": "259",
+      "B": "Survey Department",
+      "C": "Land information & site plan issuing Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3708",
+      "G": "Request  to issue/Renew Dubai Municipality plans"
+    },
+    {
+      "A": "260",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3709",
+      "G": "Request for Hydrographic Survey Data"
+    },
+    {
+      "A": "261",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3710",
+      "G": "Request for meteorological data"
+    },
+    {
+      "A": "262",
+      "B": "Survey Department",
+      "C": "Land information & site plan issuing Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "3711",
+      "G": "Request for Right of Way (ROW) co-ordinates"
+    },
+    {
+      "A": "263",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3994",
+      "G": "Request for NOC for removal of a control point"
+    },
+    {
+      "A": "264",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "4110",
+      "G": "Request to mark Qibla direction"
+    },
+    {
+      "A": "265",
+      "B": "Survey Department",
+      "C": "Geodesy and Hydrographic Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "4111",
+      "G": "Request NOC certificate after completion of the project"
+    },
+    {
+      "A": "266",
+      "B": "Survey Department",
+      "C": "Cadastral & Property Survey Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Survey Services",
+      "F": "4181",
+      "G": "Request for Arial Survey"
+    },
+    {
+      "A": "267",
+      "B": "Urban planning and studies Department",
+      "C": "Planning Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3577",
+      "G": "Request to approve project's master plan/ master plan changes"
+    },
+    {
+      "A": "268",
+      "B": "Urban planning and studies Department",
+      "C": "Planning Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3578",
+      "G": "Request to determine locations/corridors for public utilities"
+    },
+    {
+      "A": "269",
+      "B": "Urban planning and studies Department",
+      "C": "Planning Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3719",
+      "G": "Request to determine locations for different planning uses"
+    },
+    {
+      "A": "270",
+      "B": "Urban planning and studies Department",
+      "C": "Planning Studies Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Land Planning, Allocation and Compensation",
+      "F": "3722",
+      "G": "Request for a copy of the approved master plan"
+    },
+    {
+      "A": "271",
+      "B": "Waste Management Department",
+      "C": "Studies & Permits Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3004",
+      "G": "Request a Permit for Waste Management Activity (Collection/ Transport/ Trading)"
+    },
+    {
+      "A": "272",
+      "B": "Waste Management Department",
+      "C": "Specialized Cleaning Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Waste Services",
+      "F": "3006",
+      "G": "Request for Bulk Waste transfer"
+    },
+    {
+      "A": "273",
+      "B": "Waste Management Department",
+      "C": "Cleaning Services & Operations Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Waste Services",
+      "F": "3082",
+      "G": "Request for providing and changing waste Container Site"
+    },
+    {
+      "A": "274",
+      "B": "Waste Management Department",
+      "C": "Cleaning Services & Operations Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Waste Services",
+      "F": "3083",
+      "G": "Request for Waste Collection Service"
+    },
+    {
+      "A": "275",
+      "B": "Waste Management Department",
+      "C": "Waste Treatment Section",
+      "D": "Sustainability, Environment and Public Safety",
+      "E": "Waste Services",
+      "F": "3490",
+      "G": "Request for Permit of Wastes Disposal (Hazardous/Trade Wastes/Unwanted Materials)"
+    },
+    {
+      "A": "276",
+      "B": "Waste Management Department",
+      "C": "Waste Treatment Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3493",
+      "G": "Request for permit for hazardous waste transporter vehicle"
+    },
+    {
+      "A": "277",
+      "B": "Waste Management Department",
+      "C": "Cleaning Services & Operations Section",
+      "D": "Planning, Infrastructure and Building",
+      "E": "Building Permits",
+      "F": "3787",
+      "G": "Request for NOC for infrastructure and construction projects"
+    },
+    {
+      "A": "278",
+      "B": "Waste Management Department",
+      "C": "Cleaning Services & Operations Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "3917",
+      "G": "Request for Dependence the contract with the waste collection and transportation company"
+    },
+    {
+      "A": "279",
+      "B": "Waste Management Department",
+      "C": "Studies & Permits Section",
+      "D": "Business",
+      "E": "Approvals for License",
+      "F": "4090",
+      "G": "Request a Permit for Waste Transportation Vehicle (NAFITH)"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript HTML DOM</h2>
+
+<h2>----------------------</h2>
+
+<div id="main">
+<p>Finding HTML Elements by Tag Name</p>
+<p>This example demonstrates the <b>getElementsByTagName</b> method.</p>
+</div>
+
+<p id="demo"></p>
+<!--------------------------->
+<h2>----------------------</h2>
+
+<p>Finding HTML Elements by Class Name.</p>
+<p class="intro">Hello World!</p>
+<p class="intro">This example demonstrates the <b>getElementsByClassName</b> method.</p>
+<p id="demo2"></p>
+<!--------------------------->
+<h2>----------------------</h2>
+
+<p>Finding HTML Elements by Query Selector</p>
+<p class="intro3">Hello World!.</p>
+<p class="intro3">This example demonstrates the <b>querySelectorAll</b> method.</p>
+
+<p id="demo3"></p>
+<!--------------------------->
+<h2>----------------------</h2>
+
+<h2>JavaScript Validation</h2>
+
+<form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
+  Name: <input type="text" name="fname">
+  <input type="submit" value="Submit">
+</form>
+<!--------------------------->
+<h2>----------------------</h2>
+<p>Please input a number between 1 and 10:</p>
+
+<input id="numb">
+
+<button type="button" onclick="myFunction()">Submit</button>
+
+<p id="demo4"></p>
+<!--------------------------->
+<h2>----------------------</h2>
+
+<form action="/action_page.php" method="post">
+  <input type="text" name="fname" required>
+  <input type="submit" value="Submit">
+</form>
+<!--------------------------->
+
+<script>
+const x = document.getElementById("main");
+const y = x.getElementsByTagName("p");
+
+document.getElementById("demo").innerHTML = 
+'The first paragraph (index 0) inside "main" is: ' + y[0].innerHTML;
+
+const x2 = document.getElementsByClassName("intro");
+document.getElementById("demo2").innerHTML = 
+'The first paragraph (index 0) with class="intro" is: ' + x2[0].innerHTML;
+
+const x3 = document.querySelectorAll("p.intro3");
+document.getElementById("demo3").innerHTML = 
+'The first paragraph (index 0) with class="intro3" is: ' + x3[0].innerHTML;
+//---------------------------
+
+function validateForm() {
+  let x = document.forms["myForm"]["fname"].value;
+  if (x == "") {
+    alert("Name must be filled out");
+    return false;
+  }
+}
+//---------------------------
+function myFunction() {
+  // Get the value of the input field with id="numb"
+  let x = document.getElementById("numb").value;
+  // If x is Not a Number or less than one or greater than 10
+  let text;
+  if (isNaN(x) || x < 1 || x > 10) {
+    text = "Input not valid";
+  } else {
+    text = "Input OK";
+  }
+  document.getElementById("demo4").innerHTML = text;
+}
+//---------------------------
+
+
+</script>
+
+</body>
+</html>

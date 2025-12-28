@@ -1,0 +1,2515 @@
+{
+  "services": [
+    {
+      "Sr.No.": "1",
+      "Dept name": "Accreditation Department",
+      "Section Name": "Departmental Level Service",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Conformity Assessment",
+      "Service code": "3077",
+      "Service name": "Request for Accrediting Conformity assessment bodies"
+    },
+    {
+      "Sr.No.": "2",
+      "Dept name": "Accreditation Department",
+      "Section Name": "Planning & Development Office",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Conformity Assessment",
+      "Service code": "3079",
+      "Service name": "Request to participate in proficiency testing program"
+    },
+    {
+      "Sr.No.": "3",
+      "Dept name": "Accreditation Department",
+      "Section Name": "Planning & Development Office",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Conformity Assessment",
+      "Service code": "3081",
+      "Service name": "Request to register in quality assurance standards requirements training course related to accreditation"
+    },
+    {
+      "Sr.No.": "4",
+      "Dept name": "Accreditation Department",
+      "Section Name": "Departmental Level Service",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Conformity Assessment",
+      "Service code": "4114",
+      "Service name": "Request to get a Permission to Practice Activity for conformity body"
+    },
+    {
+      "Sr.No.": "5",
+      "Dept name": "Accreditation Department",
+      "Section Name": "Departmental Level Service",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Conformity Assessment",
+      "Service code": "4115",
+      "Service name": "Request for No Objection Certificate for conformity assessment body licensing"
+    },
+    {
+      "Sr.No.": "6",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2079",
+      "Service name": "Request a N.O.C to Demolish a Historical Building in the Historical area"
+    },
+    {
+      "Sr.No.": "7",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "2080",
+      "Service name": "Request for the design and execution of an advertising sign board in the historic area"
+    },
+    {
+      "Sr.No.": "8",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "2081",
+      "Service name": "Request approval for the Designed advertisement board in the historic area"
+    },
+    {
+      "Sr.No.": "9",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2082",
+      "Service name": "Request approval for the execution of an interior design for a building in the historical area"
+    },
+    {
+      "Sr.No.": "10",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2083",
+      "Service name": "Request for omitting a historic building from the affection plan"
+    },
+    {
+      "Sr.No.": "11",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2084",
+      "Service name": "Request approval for the design of a new building elevation in the historic area"
+    },
+    {
+      "Sr.No.": "12",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2085",
+      "Service name": "Request for Permit to maintain historical building owned by Dubai Goverment"
+    },
+    {
+      "Sr.No.": "13",
+      "Dept name": "Architectural Heritage and Antiquities Department",
+      "Section Name": "Architectural Heritage Projects Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "2086",
+      "Service name": "Request for Permit to maintain a building in the historical areas"
+    },
+    {
+      "Sr.No.": "14",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3401",
+      "Service name": "Request for a building permit renewal"
+    },
+    {
+      "Sr.No.": "15",
+      "Dept name": "Building Control Department",
+      "Section Name": "Departmental Level Service",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3407",
+      "Service name": "Request for temporary permit to occupy a location"
+    },
+    {
+      "Sr.No.": "16",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3418",
+      "Service name": "Request to changing project's consultant/Contractor after issuance of building permit"
+    },
+    {
+      "Sr.No.": "17",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3419",
+      "Service name": "Request to adopt changing project's consultant before issuance of building permit"
+    },
+    {
+      "Sr.No.": "18",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3422",
+      "Service name": "Request for building permit cancellation before starting the work"
+    },
+    {
+      "Sr.No.": "19",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3439",
+      "Service name": "Request to approve temporary connection of water & electricity services to projects before completion"
+    },
+    {
+      "Sr.No.": "20",
+      "Dept name": "Building Control Department",
+      "Section Name": "Departmental Level Service",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3443",
+      "Service name": "Request for \"To Whom it May Concern\" Certificate related to building issues"
+    },
+    {
+      "Sr.No.": "21",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3444",
+      "Service name": "Request to get a permit for sand transfer & Supply"
+    },
+    {
+      "Sr.No.": "22",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3445",
+      "Service name": "Request to inquire about building violations"
+    },
+    {
+      "Sr.No.": "23",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3447",
+      "Service name": "Request for Foundation Inspection"
+    },
+    {
+      "Sr.No.": "24",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3448",
+      "Service name": "Request to resolve technical disputes"
+    },
+    {
+      "Sr.No.": "25",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3449",
+      "Service name": "Request Completion certificate"
+    },
+    {
+      "Sr.No.": "26",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3456",
+      "Service name": "Request for Buildings Technical study"
+    },
+    {
+      "Sr.No.": "27",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3457",
+      "Service name": "Request for permit to carry out construction work at night"
+    },
+    {
+      "Sr.No.": "28",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3460",
+      "Service name": "Request for extension of time of the grace period to remove a violation related to buildings"
+    },
+    {
+      "Sr.No.": "29",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3568",
+      "Service name": "Request to release blocked permits/licenses-Owners"
+    },
+    {
+      "Sr.No.": "30",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3645",
+      "Service name": "Request to refund a deposit paid for grace period to remove a violation for buildings/ facilities (existing)"
+    },
+    {
+      "Sr.No.": "31",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3648",
+      "Service name": "Request for a technical report to describe existing building/facility"
+    },
+    {
+      "Sr.No.": "32",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4073",
+      "Service name": "Request to refund building/ demolition permits deposit"
+    },
+    {
+      "Sr.No.": "33",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4133",
+      "Service name": "Request for building completion with dispute"
+    },
+    {
+      "Sr.No.": "34",
+      "Dept name": "Building Control Department",
+      "Section Name": "Buildings Inspection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4157",
+      "Service name": "Request for a temporary winter camp"
+    },
+    {
+      "Sr.No.": "35",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4190",
+      "Service name": "Request for Structure Inspection"
+    },
+    {
+      "Sr.No.": "36",
+      "Dept name": "Building Control Department",
+      "Section Name": "Engineering Supervision Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4191",
+      "Service name": "Request for Services Inspection and Connection"
+    },
+    {
+      "Sr.No.": "37",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3373",
+      "Service name": "Request for Local consulting offices regestration- new registration"
+    },
+    {
+      "Sr.No.": "38",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3375",
+      "Service name": "Request to activate/renew consultant office license"
+    },
+    {
+      "Sr.No.": "39",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3376",
+      "Service name": "Request to modify consultant's registration record data - [Local office]"
+    },
+    {
+      "Sr.No.": "40",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3377",
+      "Service name": "Request for temporary license for foreign engineering consultant branch office/associate(new license)"
+    },
+    {
+      "Sr.No.": "41",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3378",
+      "Service name": "Request to modify consultant's registration record data [Branch Foreign Companies]"
+    },
+    {
+      "Sr.No.": "42",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3379",
+      "Service name": "Request to modify consultant registration status - upgrading"
+    },
+    {
+      "Sr.No.": "43",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3380",
+      "Service name": "Request for new registration - contracting companies"
+    },
+    {
+      "Sr.No.": "44",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3382",
+      "Service name": "Request to activate/renew contractor license"
+    },
+    {
+      "Sr.No.": "45",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3383",
+      "Service name": "Request to modify contractor's registration record data - [Local office]"
+    },
+    {
+      "Sr.No.": "46",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3384",
+      "Service name": "Request for temporary license for foreign contracting company branch office/associate (new license)"
+    },
+    {
+      "Sr.No.": "47",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3385",
+      "Service name": "Request to modify contractor's registration record data [Foreign engineering companies]"
+    },
+    {
+      "Sr.No.": "48",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3386",
+      "Service name": "Request to modify contractor registration status - upgrading"
+    },
+    {
+      "Sr.No.": "49",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3387",
+      "Service name": "Request to be registered in the engineering consultation practitioners register"
+    },
+    {
+      "Sr.No.": "50",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3388",
+      "Service name": "Request to be registered in the contracting practitioners register"
+    },
+    {
+      "Sr.No.": "51",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3389",
+      "Service name": "Request to approve assigning specialized project to a branch of foreign consultant office"
+    },
+    {
+      "Sr.No.": "52",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3390",
+      "Service name": "Request to approve carrying out a project of a higher level"
+    },
+    {
+      "Sr.No.": "53",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3391",
+      "Service name": "Request for accreditation of  technical staff"
+    },
+    {
+      "Sr.No.": "54",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3392",
+      "Service name": "Request to Release of a blocked consultants-exception request"
+    },
+    {
+      "Sr.No.": "55",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3395",
+      "Service name": "Request to permit carrying out site preparation &/or hoarding &/or excavating &/or shoring & or pilling work (Preliminary)"
+    },
+    {
+      "Sr.No.": "56",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3396",
+      "Service name": "Request to permit carrying out site preparation &/or hoarding &/or excavating &/or shoring & or pilling work (Final)"
+    },
+    {
+      "Sr.No.": "57",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3397",
+      "Service name": "Request for New Building permit (Preliminary)"
+    },
+    {
+      "Sr.No.": "58",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3398",
+      "Service name": "Request for New Building permit (Final)"
+    },
+    {
+      "Sr.No.": "59",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3399",
+      "Service name": "Request to Permit modifications/additions for buildings -  (Preliminary("
+    },
+    {
+      "Sr.No.": "60",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3400",
+      "Service name": "Request to Permit modifications/additions for buildings -(Final)"
+    },
+    {
+      "Sr.No.": "61",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3402",
+      "Service name": "Request to extend the period for approved engineering drawings"
+    },
+    {
+      "Sr.No.": "62",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Research and Building Systems Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3403",
+      "Service name": "Request to approve a new building System"
+    },
+    {
+      "Sr.No.": "63",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3408",
+      "Service name": "Request for Permit to carryout pavements interlook"
+    },
+    {
+      "Sr.No.": "64",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3411",
+      "Service name": "Request for Painting permit"
+    },
+    {
+      "Sr.No.": "65",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3413",
+      "Service name": "Request for Maintenance permit"
+    },
+    {
+      "Sr.No.": "66",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3417",
+      "Service name": "Request to issue building Demolishing license"
+    },
+    {
+      "Sr.No.": "67",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3423",
+      "Service name": "Request for Building permit application cancellation"
+    },
+    {
+      "Sr.No.": "68",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3424",
+      "Service name": "Request for the gate level of the entrance to the building"
+    },
+    {
+      "Sr.No.": "69",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3428",
+      "Service name": "Request to permit landscaping work within road corridor"
+    },
+    {
+      "Sr.No.": "70",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3429",
+      "Service name": "Request for reserving and use external pavement (Construction period)"
+    },
+    {
+      "Sr.No.": "71",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3430",
+      "Service name": "Request for No Objection Letter to increase electric current"
+    },
+    {
+      "Sr.No.": "72",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3431",
+      "Service name": "Request for DM No Objection Letter to add new electricity/water meter"
+    },
+    {
+      "Sr.No.": "73",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3437",
+      "Service name": "Request for exception"
+    },
+    {
+      "Sr.No.": "74",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3440",
+      "Service name": "Request for copy of approved engineering drawings"
+    },
+    {
+      "Sr.No.": "75",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3530",
+      "Service name": "Request for structural license for (roof/pole)advertisement"
+    },
+    {
+      "Sr.No.": "76",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3642",
+      "Service name": "Request to Release of a blocked contractors-exception request"
+    },
+    {
+      "Sr.No.": "77",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Departmental Level Services",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "3992",
+      "Service name": "Request for training on online building services"
+    },
+    {
+      "Sr.No.": "78",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "4018",
+      "Service name": "Request for a Permit for setting up temporary tents"
+    },
+    {
+      "Sr.No.": "79",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4122",
+      "Service name": "Request to approve a project if blocked for new projects- Quota study"
+    },
+    {
+      "Sr.No.": "80",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4127",
+      "Service name": "Request to Permit simple modifications/ additions to an existing building(s)"
+    },
+    {
+      "Sr.No.": "81",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4151",
+      "Service name": "Request to modify building materials suppliers and manufacturers registration record data"
+    },
+    {
+      "Sr.No.": "82",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4152",
+      "Service name": "Request to be registered in the Building materials suppliers and manufacturers practitioners register"
+    },
+    {
+      "Sr.No.": "83",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4153",
+      "Service name": "Request to release blocked suppliers and manufacturer of building materials-exception request"
+    },
+    {
+      "Sr.No.": "84",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4154",
+      "Service name": "Request of Building materials suppliers and manufacturers registration"
+    },
+    {
+      "Sr.No.": "85",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Consultants & Contractors Qualification Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Consultants, Contractors and Building Materials Suppliers Services",
+      "Service code": "4155",
+      "Service name": "Request to activate/renew building materials suppliers and manufacturers registration"
+    },
+    {
+      "Sr.No.": "86",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4183",
+      "Service name": "Request for Boundary wall / fence"
+    },
+    {
+      "Sr.No.": "87",
+      "Dept name": "Building Permits Department",
+      "Section Name": "Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4193",
+      "Service name": "Request for self decor Permit"
+    },
+    {
+      "Sr.No.": "88",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Children City Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3059",
+      "Service name": "Request to visit the Children City"
+    },
+    {
+      "Sr.No.": "89",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Children City Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3060",
+      "Service name": "Request to rent Children City facilities"
+    },
+    {
+      "Sr.No.": "90",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Children City Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3061",
+      "Service name": "Request to Issue/ Renew Children City membership card"
+    },
+    {
+      "Sr.No.": "91",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Parks and Recreation Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3941",
+      "Service name": "Request for Dubai Public Parks Membership Card"
+    },
+    {
+      "Sr.No.": "92",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Parks and Recreation Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3942",
+      "Service name": "Request for Mishref park swimming pools membership card"
+    },
+    {
+      "Sr.No.": "93",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Parks and Recreation Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3944",
+      "Service name": "Request submitted to rent Al-Mamzar Park Chalet"
+    },
+    {
+      "Sr.No.": "94",
+      "Dept name": "Department of Public Parks and Recreational Facilities",
+      "Section Name": "Parks and Recreation Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "4020",
+      "Service name": "Filming / Promotion Request at Public Parks"
+    },
+    {
+      "Sr.No.": "95",
+      "Dept name": "Department of Sewerage Treatment Plants and Drainage Network",
+      "Section Name": "Technical and Administrative Support Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3053",
+      "Service name": "Request for Sewage withdrawal"
+    },
+    {
+      "Sr.No.": "96",
+      "Dept name": "Department of Sewerage Treatment Plants and Drainage Network",
+      "Section Name": "Technical and Administrative Support Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3728",
+      "Service name": "Request for registration of septic tanks"
+    },
+    {
+      "Sr.No.": "97",
+      "Dept name": "Department of Sewerage Treatment Plants and Drainage Network",
+      "Section Name": "Technical and Administrative Support Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3730",
+      "Service name": "Request to buy organic fertilizers"
+    },
+    {
+      "Sr.No.": "98",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3039",
+      "Service name": "Request to adjust Manholes & FIC levels"
+    },
+    {
+      "Sr.No.": "99",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage & Irrigation Systems Planning &Design Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3040",
+      "Service name": "Request for No Objection Certificate for drainage & irrigation networks"
+    },
+    {
+      "Sr.No.": "100",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3049",
+      "Service name": "Request for a permit for land draining and dewatering"
+    },
+    {
+      "Sr.No.": "101",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3050",
+      "Service name": "Request for a permanent connection to sewerage network or additional connection"
+    },
+    {
+      "Sr.No.": "102",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3202",
+      "Service name": "Request to change (FIC) location or rain water drainage connection point /lines position"
+    },
+    {
+      "Sr.No.": "103",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3204",
+      "Service name": "Request to re-allocate sewer line(s) location"
+    },
+    {
+      "Sr.No.": "104",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3495",
+      "Service name": "Request for NOC to Discharge Groundwater into Temporary Lagoons"
+    },
+    {
+      "Sr.No.": "105",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3796",
+      "Service name": "Request for a temporary connection to a sewerage network"
+    },
+    {
+      "Sr.No.": "106",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "4131",
+      "Service name": "Request for Disconnection of Drainage Services"
+    },
+    {
+      "Sr.No.": "107",
+      "Dept name": "Drainage Projects Department",
+      "Section Name": "Drainage Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "4134",
+      "Service name": "Request for connection to storm water network"
+    },
+    {
+      "Sr.No.": "108",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Product Conformity Assessment Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "ProductConformity",
+      "Service code": "2985",
+      "Service name": "Request  for Factory Assessment Certification/ Conformerty mark and Technical Approval"
+    },
+    {
+      "Sr.No.": "109",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Consumer Products and Commodities Laboratory Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3032",
+      "Service name": "Request for testing Consumers products"
+    },
+    {
+      "Sr.No.": "110",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Product Conformity Assessment Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "ProductConformity",
+      "Service code": "3043",
+      "Service name": "Request for block batch and Type 1 certification"
+    },
+    {
+      "Sr.No.": "111",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Metrology Laboratories Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3044",
+      "Service name": "Request for calibration of instruments and equipment"
+    },
+    {
+      "Sr.No.": "112",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Food & Environment Laboratories Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3046",
+      "Service name": "Request for testing food items"
+    },
+    {
+      "Sr.No.": "113",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Consumer Products and Commodities Laboratory Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3051",
+      "Service name": "Request for Testing and Hallmarking of precious metals and gemstones"
+    },
+    {
+      "Sr.No.": "114",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Construction Materials Laboratory Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3070",
+      "Service name": "Request Testing Of Construction Materials Samples"
+    },
+    {
+      "Sr.No.": "115",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Food & Environment Laboratories Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3076",
+      "Service name": "Request for testing environmental samples"
+    },
+    {
+      "Sr.No.": "116",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Product Conformity Assessment Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "ProductConformity",
+      "Service code": "3270",
+      "Service name": "Request for standards and publications prepared by Dubai Municipality"
+    },
+    {
+      "Sr.No.": "117",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Renewable and Electromechanical Energy Laboratory Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3505",
+      "Service name": "Request for Testing Electromechanical Appliances"
+    },
+    {
+      "Sr.No.": "118",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Product Conformity Assessment Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "ProductConformity",
+      "Service code": "4177",
+      "Service name": "Request for Registration of Suppliers of Certified Products"
+    },
+    {
+      "Sr.No.": "119",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Construction Materials Laboratory Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "4179",
+      "Service name": "Project Registration-For Testing Construction Materials"
+    },
+    {
+      "Sr.No.": "120",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Departmental Level Services",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "4180",
+      "Service name": "Request for training in dubai Central Laboratory"
+    },
+    {
+      "Sr.No.": "121",
+      "Dept name": "Dubai Central Laboratory Department",
+      "Section Name": "Product Conformity Assessment Section",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "ProductConformity",
+      "Service code": "4192",
+      "Service name": "Request for Verification and Attestation of Conformity"
+    },
+    {
+      "Sr.No.": "122",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3279",
+      "Service name": "Request for NOC for Construction of Coastal Structures within The Coastal Zone & Inland Waterways"
+    },
+    {
+      "Sr.No.": "123",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3280",
+      "Service name": "Request for Marine Data"
+    },
+    {
+      "Sr.No.": "124",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3464",
+      "Service name": "Request for NOC for Sand Excavation within the Coastal Zone"
+    },
+    {
+      "Sr.No.": "125",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3465",
+      "Service name": "Request for NOC for Dredging within the Coastal Zone"
+    },
+    {
+      "Sr.No.": "126",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3466",
+      "Service name": "Request for NOC to Discharge Groundwater to the Sea or Inland Waterways"
+    },
+    {
+      "Sr.No.": "127",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3468",
+      "Service name": "Request for NOC for Activities on the Beaches & Inland Waterways"
+    },
+    {
+      "Sr.No.": "128",
+      "Dept name": "Environment Department",
+      "Section Name": "Environmental Planning & Studies Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3485",
+      "Service name": "Request for Environmental Clearance for Industrial Projects"
+    },
+    {
+      "Sr.No.": "129",
+      "Dept name": "Environment Department",
+      "Section Name": "Environmental Planning & Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3486",
+      "Service name": "Request for environmental Permit for developing & infrastructure projects"
+    },
+    {
+      "Sr.No.": "130",
+      "Dept name": "Environment Department",
+      "Section Name": "Environmental Planning & Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3487",
+      "Service name": "Request for No Objection Certificate for Telecommunication Towers"
+    },
+    {
+      "Sr.No.": "131",
+      "Dept name": "Environment Department",
+      "Section Name": "Environmental Planning & Studies Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3494",
+      "Service name": "Request for Permit to Store Dangerous goods"
+    },
+    {
+      "Sr.No.": "132",
+      "Dept name": "Environment Department",
+      "Section Name": "Natural Resources Protection Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3496",
+      "Service name": "Request for No Objection Certificate for Well Drilling"
+    },
+    {
+      "Sr.No.": "133",
+      "Dept name": "Environment Department",
+      "Section Name": "Environmental Control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3498",
+      "Service name": "Request for Permit to get agricultural Soil"
+    },
+    {
+      "Sr.No.": "134",
+      "Dept name": "Environment Department",
+      "Section Name": "Natural Resources Protection Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3500",
+      "Service name": "Request for Recreational Fishing License string and hooks)"
+    },
+    {
+      "Sr.No.": "135",
+      "Dept name": "Environment Department",
+      "Section Name": "Natural Resources Protection Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3503",
+      "Service name": "Request for Permit to Visit Wildlife Sanctuary"
+    },
+    {
+      "Sr.No.": "136",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3504",
+      "Service name": "Request for No Objection Certificate for draw water from marine environment"
+    },
+    {
+      "Sr.No.": "137",
+      "Dept name": "Environment Department",
+      "Section Name": "Coastal Environment Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3701",
+      "Service name": "Request for NOC for Construction of Minor Structures within The Coastal Zone & Inland Waterways"
+    },
+    {
+      "Sr.No.": "138",
+      "Dept name": "Environment Department",
+      "Section Name": "Natural Resources Protection Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "3880",
+      "Service name": "Request for artisanal Fishing License"
+    },
+    {
+      "Sr.No.": "139",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Permit Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3583",
+      "Service name": "Request for planning permits"
+    },
+    {
+      "Sr.No.": "140",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3586",
+      "Service name": "Request for purchasing/combining areas adjacent to the plot"
+    },
+    {
+      "Sr.No.": "141",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3587",
+      "Service name": "Inquire about Industrial Land or Similar Activities"
+    },
+    {
+      "Sr.No.": "142",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3589",
+      "Service name": "Request for Initial temporary land usage approval"
+    },
+    {
+      "Sr.No.": "143",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3590",
+      "Service name": "Request for land allocation-public services/facilities"
+    },
+    {
+      "Sr.No.": "144",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3821",
+      "Service name": "Request for an advertisement permit for banners"
+    },
+    {
+      "Sr.No.": "145",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3848",
+      "Service name": "Request for an Approval for Advertisement Mopis/light poles"
+    },
+    {
+      "Sr.No.": "146",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3849",
+      "Service name": "Request for an Approval  for Advertisement on Hoarding/ Unipole/ Minipole/ On the top of buildings/Megacom/Electronic/Paylon"
+    },
+    {
+      "Sr.No.": "147",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3850",
+      "Service name": "Request for an Advertisement permit for air balloons or air filled models"
+    },
+    {
+      "Sr.No.": "148",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3851",
+      "Service name": "Request for an Advertisement permit on Airplanes medium"
+    },
+    {
+      "Sr.No.": "149",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3852",
+      "Service name": "Request for an Advertisement permit on building facade/ buildings and towers names"
+    },
+    {
+      "Sr.No.": "150",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3853",
+      "Service name": "Request for an Advertisement permit in booklets and maps"
+    },
+    {
+      "Sr.No.": "151",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Advertisement Section",
+      "Category": "Business",
+      "Subcategory": "Advertisement Permits",
+      "Service code": "3854",
+      "Service name": "Request for an Advertisement permit for advertising content"
+    },
+    {
+      "Sr.No.": "152",
+      "Dept name": "Executive Planning Department",
+      "Section Name": "Planning Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4136",
+      "Service name": "Request for renewal of desert tourism camps contracts"
+    },
+    {
+      "Sr.No.": "153",
+      "Dept name": "Finance Department",
+      "Section Name": "Accounts Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "2207",
+      "Service name": "Request to refund deposited insurance"
+    },
+    {
+      "Sr.No.": "154",
+      "Dept name": "Finance Department",
+      "Section Name": "Treasury Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "2309",
+      "Service name": "Request for issuing receipts"
+    },
+    {
+      "Sr.No.": "155",
+      "Dept name": "Finance Department",
+      "Section Name": "Compensation Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3864",
+      "Service name": "Request for Monetary Compensation on Properties/ Lands that are effected by the Urban Planning Projects"
+    },
+    {
+      "Sr.No.": "156",
+      "Dept name": "Finance Department",
+      "Section Name": "Treasury Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "4068",
+      "Service name": "Request to get Payment Receipt (Loss of payment receipt cases)"
+    },
+    {
+      "Sr.No.": "157",
+      "Dept name": "Finance Department",
+      "Section Name": "Compensation Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "4159",
+      "Service name": "Request for Evaluation third parties projects"
+    },
+    {
+      "Sr.No.": "158",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Studies and Nutrition System Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2974",
+      "Service name": "Request for Food Item Registration and Label Assessment"
+    },
+    {
+      "Sr.No.": "159",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Permits and Applied Nutrition Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2975",
+      "Service name": "Request for Permit Related to Food Stuff Establishment"
+    },
+    {
+      "Sr.No.": "160",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Permits and Applied Nutrition Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "2976",
+      "Service name": "Request for Food Stuff Establishment Trade License NOC"
+    },
+    {
+      "Sr.No.": "161",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Permits and Applied Nutrition Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "2978",
+      "Service name": "Approval of Training/Consultancy Companies"
+    },
+    {
+      "Sr.No.": "162",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2980",
+      "Service name": "Request for Food Consignment Release permit."
+    },
+    {
+      "Sr.No.": "163",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2981",
+      "Service name": "Request to transfer food consignment from Dubai ports to other Emirates and vise versa"
+    },
+    {
+      "Sr.No.": "164",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2982",
+      "Service name": "Request to approve Releasing of Food consignment for Re-export Purpose"
+    },
+    {
+      "Sr.No.": "165",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2983",
+      "Service name": "Request for Food Export/ Food Health certificate"
+    },
+    {
+      "Sr.No.": "166",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "2984",
+      "Service name": "Request to approve food Items Destruction"
+    },
+    {
+      "Sr.No.": "167",
+      "Dept name": "Food Safety Department",
+      "Section Name": "Food Trade Control Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "4004",
+      "Service name": "Pay import/Export violation fines"
+    },
+    {
+      "Sr.No.": "168",
+      "Dept name": "General Maintenance Department",
+      "Section Name": "Technical Services Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4117",
+      "Service name": "Request for a design of service blocks drawings for national houses/farms"
+    },
+    {
+      "Sr.No.": "169",
+      "Dept name": "General Maintenance Department",
+      "Section Name": "Governmental  Buildings and Facilities Maintenance Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4118",
+      "Service name": "Request for Evaluation of Maintenance Works"
+    },
+    {
+      "Sr.No.": "170",
+      "Dept name": "General Projects Department",
+      "Section Name": "Departmental Level Services",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3041",
+      "Service name": "Project Management Request"
+    },
+    {
+      "Sr.No.": "171",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Services and Claims Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "2206",
+      "Service name": "Request for DM Fines/ Fees Return"
+    },
+    {
+      "Sr.No.": "172",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Services and Claims Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "2235",
+      "Service name": "Request for DM Fines/ Violations Inquiry"
+    },
+    {
+      "Sr.No.": "173",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Housing and Marlets Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "4113",
+      "Service name": "Request to update residential data"
+    },
+    {
+      "Sr.No.": "174",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Hotel Establishments Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "4121",
+      "Service name": "Request for No Objection to activate the tourism license"
+    },
+    {
+      "Sr.No.": "175",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Hotel Establishments Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Hotels, Commercial and Residential Fees",
+      "Service code": "4137",
+      "Service name": "Request of  DM Fees payment for Hotels and leisure Establishments"
+    },
+    {
+      "Sr.No.": "176",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Housing and Marlets Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Hotels, Commercial and Residential Fees",
+      "Service code": "4146",
+      "Service name": "Request to update municipality fees on trade licenses"
+    },
+    {
+      "Sr.No.": "177",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Services and Claims Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Financial Services",
+      "Service code": "4178",
+      "Service name": "Request for Fines Installment"
+    },
+    {
+      "Sr.No.": "178",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Housing and Marlets Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Hotels, Commercial and Residential Fees",
+      "Service code": "4185",
+      "Service name": "Request  for Markets Fees Calculation for Private Properties and Investment Plots"
+    },
+    {
+      "Sr.No.": "179",
+      "Dept name": "General Revenues Department",
+      "Section Name": "Housing and Marlets Revenues Section",
+      "Category": "Business",
+      "Subcategory": "Hotels, Commercial and Residential Fees",
+      "Service code": "4186",
+      "Service name": "Request for Markets fees calculation for hotel establishments"
+    },
+    {
+      "Sr.No.": "180",
+      "Dept name": "Geographical Information System Center",
+      "Section Name": "Geoinformation Network Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Geospatial Information",
+      "Service code": "2163",
+      "Service name": "Request for Geospatial Data Access"
+    },
+    {
+      "Sr.No.": "181",
+      "Dept name": "Geographical Information System Center",
+      "Section Name": "GIS Data Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Geospatial Information",
+      "Service code": "2165",
+      "Service name": "Request Geographic map and Data"
+    },
+    {
+      "Sr.No.": "182",
+      "Dept name": "Geographical Information System Center",
+      "Section Name": "Geoinformation Network Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Geospatial Information",
+      "Service code": "3712",
+      "Service name": "Request Amakin Viewer Privilege"
+    },
+    {
+      "Sr.No.": "183",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Irrigation Systems Operation & Maintenance Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3054",
+      "Service name": "Request to execute limit irrigation network"
+    },
+    {
+      "Sr.No.": "184",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Irrigation Projects Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3055",
+      "Service name": "Request for connection with irrigation network system to get treated wastewater"
+    },
+    {
+      "Sr.No.": "185",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Irrigation Projects Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Drainage and Irrigation Networks Services",
+      "Service code": "3088",
+      "Service name": "Request to approve project designs irrigation systems"
+    },
+    {
+      "Sr.No.": "186",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Horticulture Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3909",
+      "Service name": "Request for NOC to work on the cultivated areas"
+    },
+    {
+      "Sr.No.": "187",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Horticulture Services Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3945",
+      "Service name": "Request for Tree pruning for household"
+    },
+    {
+      "Sr.No.": "188",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Horticulture Services Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3947",
+      "Service name": "Request for NOC to obtain trade license to practice horticulture activity in Dubai"
+    },
+    {
+      "Sr.No.": "189",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Horticulture Services Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "3949",
+      "Service name": "Request to buy horticulture plants"
+    },
+    {
+      "Sr.No.": "190",
+      "Dept name": "Horticulture and Irrigation Department",
+      "Section Name": "Horticulture Services Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Agriculture Services",
+      "Service code": "4025",
+      "Service name": "Request for agricultural pests control"
+    },
+    {
+      "Sr.No.": "191",
+      "Dept name": "Human Resources Department",
+      "Section Name": "Dubai Municipality Club Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "4059",
+      "Service name": "Request of issuance/ renewal Dubai Municipality Club Membership Card"
+    },
+    {
+      "Sr.No.": "192",
+      "Dept name": "Human Resources Department",
+      "Section Name": "Dubai Municipality Club Section",
+      "Category": "Recreation",
+      "Subcategory": "Recreational Services",
+      "Service code": "4064",
+      "Service name": "Request to reserve DM Club Facilities/ Services"
+    },
+    {
+      "Sr.No.": "193",
+      "Dept name": "Investment Department",
+      "Section Name": "Market Management Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "2997",
+      "Service name": "Request to enter drivers lounge/ Fruits and Vegetable Market"
+    },
+    {
+      "Sr.No.": "194",
+      "Dept name": "Investment Department",
+      "Section Name": "Market Management Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "2998",
+      "Service name": "Request to enter/ensure parking for refrigerated trucks in the dump yard of fruit and vegetable market"
+    },
+    {
+      "Sr.No.": "195",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3000",
+      "Service name": "Request to transfer or exchange leased properties in DM Markets"
+    },
+    {
+      "Sr.No.": "196",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3002",
+      "Service name": "Request to present an investment projects related to the services/municipal facilities"
+    },
+    {
+      "Sr.No.": "197",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3066",
+      "Service name": "Request to lease available municipal properties"
+    },
+    {
+      "Sr.No.": "198",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3067",
+      "Service name": "Request for Tenancy Contract Renewal"
+    },
+    {
+      "Sr.No.": "199",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3068",
+      "Service name": "Request for Tenancy Contract Termination"
+    },
+    {
+      "Sr.No.": "200",
+      "Dept name": "Investment Department",
+      "Section Name": "Investment Development Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "3069",
+      "Service name": "Request to transfer the lease to the heirs"
+    },
+    {
+      "Sr.No.": "201",
+      "Dept name": "Investment Department",
+      "Section Name": "Market Management Section",
+      "Category": "Business",
+      "Subcategory": "Municipality Markets Services",
+      "Service code": "4156",
+      "Service name": "Request approval for modifications/additions in leased properties in DM Markets"
+    },
+    {
+      "Sr.No.": "202",
+      "Dept name": "Municipality Centers Department",
+      "Section Name": "Departmental Level Services",
+      "Category": "Product Conformity, Lab Test and Calibration",
+      "Subcategory": "Lab Tests and Calibration",
+      "Service code": "3222",
+      "Service name": "Request to purchase books"
+    },
+    {
+      "Sr.No.": "203",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "2979",
+      "Service name": "Request to Food Contact Materials Registeration"
+    },
+    {
+      "Sr.No.": "204",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3542",
+      "Service name": "Request for Common Kitchen in Labor Accommodation"
+    },
+    {
+      "Sr.No.": "205",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3550",
+      "Service name": "Request for approval of public and private Swimming Pool Drawings"
+    },
+    {
+      "Sr.No.": "206",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Environmental Health Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3551",
+      "Service name": "Request for building health & safety self- compliance report"
+    },
+    {
+      "Sr.No.": "207",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "3552",
+      "Service name": "Request for Permit for Toys Importation"
+    },
+    {
+      "Sr.No.": "208",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3553",
+      "Service name": "Request for Smoking Area Permit"
+    },
+    {
+      "Sr.No.": "209",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3554",
+      "Service name": "Request for permit for activity or play area"
+    },
+    {
+      "Sr.No.": "210",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "3555",
+      "Service name": "Request for Consumer Product Import / Re Export"
+    },
+    {
+      "Sr.No.": "211",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "3560",
+      "Service name": "Request for Consumer Product Registration (MONTAJI)"
+    },
+    {
+      "Sr.No.": "212",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "3835",
+      "Service name": "Request for Free Sale Certification"
+    },
+    {
+      "Sr.No.": "213",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "3836",
+      "Service name": "Request for No Objection Permit to approve Consumer Products Advertisements"
+    },
+    {
+      "Sr.No.": "214",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Systems & Studies Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3841",
+      "Service name": "Request for Accident Investigation Report"
+    },
+    {
+      "Sr.No.": "215",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "3844",
+      "Service name": "Request for Guard Residence Permit"
+    },
+    {
+      "Sr.No.": "216",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3950",
+      "Service name": "Request for No Objection Certificate  for health & safety activity"
+    },
+    {
+      "Sr.No.": "217",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Consumer Products",
+      "Service code": "4158",
+      "Service name": "Request to approve Modification in Consumer Products Label"
+    },
+    {
+      "Sr.No.": "218",
+      "Dept name": "Public Health & Safety Department",
+      "Section Name": "Registration & Permits Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "4187",
+      "Service name": "Request  for Annual approval of Health Consultancy & Training companies"
+    },
+    {
+      "Sr.No.": "219",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3170",
+      "Service name": "Request for health requirements compliance report to establish veterinary Activity (temporary / permanent)"
+    },
+    {
+      "Sr.No.": "220",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "3173",
+      "Service name": "Request to receive confiscated stray animals"
+    },
+    {
+      "Sr.No.": "221",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Veterinary Services",
+      "Service code": "3174",
+      "Service name": "Request for veterinary item registration"
+    },
+    {
+      "Sr.No.": "222",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "3177",
+      "Service name": "Request for animal treatment"
+    },
+    {
+      "Sr.No.": "223",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "3179",
+      "Service name": "Request for animal registration /numbering"
+    },
+    {
+      "Sr.No.": "224",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "3182",
+      "Service name": "Request for Veterinary Health Certificate"
+    },
+    {
+      "Sr.No.": "225",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Pest Control Services",
+      "Service code": "3184",
+      "Service name": "Request for pesticide efficancy test"
+    },
+    {
+      "Sr.No.": "226",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3187",
+      "Service name": "Request for approval of pest control supervisor/operator"
+    },
+    {
+      "Sr.No.": "227",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3188",
+      "Service name": "Request for public health pest control training courses enrollment"
+    },
+    {
+      "Sr.No.": "228",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Pest Control Services",
+      "Service code": "3193",
+      "Service name": "Request for identification of pest specimens"
+    },
+    {
+      "Sr.No.": "229",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Pest Control Services",
+      "Service code": "3196",
+      "Service name": "Request for public health Pest Control"
+    },
+    {
+      "Sr.No.": "230",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Abattoirs Section",
+      "Category": "Business",
+      "Subcategory": "Food Services",
+      "Service code": "3198",
+      "Service name": "Request for slaughterhouse(Abattoir) services"
+    },
+    {
+      "Sr.No.": "231",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "3828",
+      "Service name": "Request for veterinary parasites control"
+    },
+    {
+      "Sr.No.": "232",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Pest Control Services",
+      "Service code": "3912",
+      "Service name": "Request for ship sanitation certificate"
+    },
+    {
+      "Sr.No.": "233",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3913",
+      "Service name": "Request for NOC for public health pest control activity"
+    },
+    {
+      "Sr.No.": "234",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Pest Control Services",
+      "Service code": "3914",
+      "Service name": "Request for Materials and Products fumigation permit"
+    },
+    {
+      "Sr.No.": "235",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Public Health pest control Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3915",
+      "Service name": "Request for pest control supervisor/operator identity card"
+    },
+    {
+      "Sr.No.": "236",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Veterinary Services",
+      "Service code": "3919",
+      "Service name": "Request for permit to release imported veterinary shipments"
+    },
+    {
+      "Sr.No.": "237",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Veterinary Services",
+      "Service code": "3920",
+      "Service name": "Request permit to admit animals/veterinary products into the Markets"
+    },
+    {
+      "Sr.No.": "238",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "4130",
+      "Service name": "Request for adopting a pet"
+    },
+    {
+      "Sr.No.": "239",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Veterinary Services Section",
+      "Category": "Business",
+      "Subcategory": "Animal Care",
+      "Service code": "4141",
+      "Service name": "Request for Veterinary Health Card"
+    },
+    {
+      "Sr.No.": "240",
+      "Dept name": "Public Health Services Department",
+      "Section Name": "Clinic and Medical Services Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Health and Public Safety",
+      "Service code": "4167",
+      "Service name": "Request related to deceased people"
+    },
+    {
+      "Sr.No.": "241",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3682",
+      "Service name": "Request to review gate level calculations"
+    },
+    {
+      "Sr.No.": "242",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3683",
+      "Service name": "Request for checking service line route/ level"
+    },
+    {
+      "Sr.No.": "243",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3687",
+      "Service name": "Request for Marine Demarcation"
+    },
+    {
+      "Sr.No.": "244",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3688",
+      "Service name": "Request for Electronic Navigation Charts ENC."
+    },
+    {
+      "Sr.No.": "245",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3692",
+      "Service name": "Request for orthometric height conversion"
+    },
+    {
+      "Sr.No.": "246",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3693",
+      "Service name": "Request For Coordinates Transformation"
+    },
+    {
+      "Sr.No.": "247",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3694",
+      "Service name": "Request for the raw GPS data"
+    },
+    {
+      "Sr.No.": "248",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3695",
+      "Service name": "Request for surveyors assessment certificate"
+    },
+    {
+      "Sr.No.": "249",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3696",
+      "Service name": "Request for Final Survey Certificate"
+    },
+    {
+      "Sr.No.": "250",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3697",
+      "Service name": "Request for Survey Report"
+    },
+    {
+      "Sr.No.": "251",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3698",
+      "Service name": "Request for Construction Demarcation"
+    },
+    {
+      "Sr.No.": "252",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3699",
+      "Service name": "Request for New Control Points Establishment"
+    },
+    {
+      "Sr.No.": "253",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3700",
+      "Service name": "Request for Initial NOC to start Project"
+    },
+    {
+      "Sr.No.": "254",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3702",
+      "Service name": "Request for Digital Terrain Model Data"
+    },
+    {
+      "Sr.No.": "255",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3704",
+      "Service name": "Request for Defect Liability Certificate after the maintenance period"
+    },
+    {
+      "Sr.No.": "256",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3705",
+      "Service name": "Request for Dubai Virtual Reference System (DVRS) Real time subscription"
+    },
+    {
+      "Sr.No.": "257",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3706",
+      "Service name": "Request For Control Coordinates (Hz & V)"
+    },
+    {
+      "Sr.No.": "258",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3707",
+      "Service name": "Request for Re-Check and re-setting land demarcation"
+    },
+    {
+      "Sr.No.": "259",
+      "Dept name": "Survey Department",
+      "Section Name": "Land information & site plan issuing Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3708",
+      "Service name": "Request  to issue/Renew Dubai Municipality plans"
+    },
+    {
+      "Sr.No.": "260",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3709",
+      "Service name": "Request for Hydrographic Survey Data"
+    },
+    {
+      "Sr.No.": "261",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3710",
+      "Service name": "Request for meteorological data"
+    },
+    {
+      "Sr.No.": "262",
+      "Dept name": "Survey Department",
+      "Section Name": "Land information & site plan issuing Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "3711",
+      "Service name": "Request for Right of Way (ROW) co-ordinates"
+    },
+    {
+      "Sr.No.": "263",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3994",
+      "Service name": "Request for NOC for removal of a control point"
+    },
+    {
+      "Sr.No.": "264",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "4110",
+      "Service name": "Request to mark Qibla direction"
+    },
+    {
+      "Sr.No.": "265",
+      "Dept name": "Survey Department",
+      "Section Name": "Geodesy and Hydrographic Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "4111",
+      "Service name": "Request NOC certificate after completion of the project"
+    },
+    {
+      "Sr.No.": "266",
+      "Dept name": "Survey Department",
+      "Section Name": "Cadastral & Property Survey Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Survey Services",
+      "Service code": "4181",
+      "Service name": "Request for Arial Survey"
+    },
+    {
+      "Sr.No.": "267",
+      "Dept name": "Urban planning and studies Department",
+      "Section Name": "Planning Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3577",
+      "Service name": "Request to approve project's master plan/ master plan changes"
+    },
+    {
+      "Sr.No.": "268",
+      "Dept name": "Urban planning and studies Department",
+      "Section Name": "Planning Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3578",
+      "Service name": "Request to determine locations/corridors for public utilities"
+    },
+    {
+      "Sr.No.": "269",
+      "Dept name": "Urban planning and studies Department",
+      "Section Name": "Planning Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3719",
+      "Service name": "Request to determine locations for different planning uses"
+    },
+    {
+      "Sr.No.": "270",
+      "Dept name": "Urban planning and studies Department",
+      "Section Name": "Planning Studies Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Land Planning, Allocation and Compensation",
+      "Service code": "3722",
+      "Service name": "Request for a copy of the approved master plan"
+    },
+    {
+      "Sr.No.": "271",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Studies & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3004",
+      "Service name": "Request a Permit for Waste Management Activity (Collection/ Transport/ Trading)"
+    },
+    {
+      "Sr.No.": "272",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Specialized Cleaning Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Waste Services",
+      "Service code": "3006",
+      "Service name": "Request for Bulk Waste transfer"
+    },
+    {
+      "Sr.No.": "273",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Cleaning Services & Operations Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Waste Services",
+      "Service code": "3082",
+      "Service name": "Request for providing and changing waste Container Site"
+    },
+    {
+      "Sr.No.": "274",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Cleaning Services & Operations Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Waste Services",
+      "Service code": "3083",
+      "Service name": "Request for Waste Collection Service"
+    },
+    {
+      "Sr.No.": "275",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Waste Treatment Section",
+      "Category": "Sustainability, Environment and Public Safety",
+      "Subcategory": "Waste Services",
+      "Service code": "3490",
+      "Service name": "Request for Permit of Wastes Disposal (Hazardous/Trade Wastes/Unwanted Materials)"
+    },
+    {
+      "Sr.No.": "276",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Waste Treatment Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3493",
+      "Service name": "Request for permit for hazardous waste transporter vehicle"
+    },
+    {
+      "Sr.No.": "277",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Cleaning Services & Operations Section",
+      "Category": "Planning, Infrastructure and Building",
+      "Subcategory": "Building Permits",
+      "Service code": "3787",
+      "Service name": "Request for NOC for infrastructure and construction projects"
+    },
+    {
+      "Sr.No.": "278",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Cleaning Services & Operations Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "3917",
+      "Service name": "Request for Dependence the contract with the waste collection and transportation company"
+    },
+    {
+      "Sr.No.": "279",
+      "Dept name": "Waste Management Department",
+      "Section Name": "Studies & Permits Section",
+      "Category": "Business",
+      "Subcategory": "Approvals for License",
+      "Service code": "4090",
+      "Service name": "Request a Permit for Waste Transportation Vehicle (NAFITH)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "editor.formatOnSave": true,
+  "typescript.suggest.autoImports": true,
+  "typescript.preferences.quoteStyle": "single"
+}
